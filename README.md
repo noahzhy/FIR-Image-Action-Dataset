@@ -77,6 +77,13 @@ There are five type of heat source.
 }
 ```
 
+## Ethics, De-identification & Takedown Policy
+
+- **Independent Research & IRB Disclosure**: *"This work was conducted independently without institutional affiliation; therefore, formal institutional IRB review was not accessible."* All data collection strictly adhered to the Declaration of Helsinki and minimal-risk human-subjects research principles.
+- **Informed Consent & Minimal-Risk Adult Participation**: All recordings capture non-invasive indoor daily activities and cushioned simulated falls (`Minimal Risk`) performed voluntarily without compensation by consenting adult volunteers (no minors or vulnerable populations). Every participant signed a written informed consent form prior to recording; the blank template is provided in [`INFORMED_CONSENT_TEMPLATE.md`](INFORMED_CONSENT_TEMPLATE.md).
+- **Technical De-identification**: The $24\times32$ thermal array natively captures no facial features or audio/voiceprints. The de-identified benchmark release package strips synchronized RGB videos, facial imagery, voiceprints/audio, raw wall-clock timestamps, device identifiers, and other quasi-identifiers so released thermal matrices cannot be reverse-engineered to identify any individual.
+- **Takedown Policy**: Any participant may contact the repository maintainers at any time to request **permanent deletion** of all recordings and derived samples corresponding to their participation.
+
 ## License
 
 This dataset is released under the [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/) license. The complete official Legal Code is provided in [`LICENSE`](LICENSE).
